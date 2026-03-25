@@ -45,3 +45,9 @@ func BenchmarkAdd(b *testing.B){
 		Add(4, 6)
 	}
 }
+
+func BenchmarkSub(b *testing.B){
+	for i:=0; i<=b.N; i++{
+		Sub(16, 6)
+	}
+}
